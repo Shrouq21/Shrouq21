@@ -1,5 +1,5 @@
 
-# Hi, I'm Shrouq Asaad 👋
+# Hi, I'm Shrouq Asaad 
 
 ### Aspiring Software Engineer | Java Backend Developer | Competitive Programmer
 
@@ -13,12 +13,12 @@ I enjoy solving challenging problems, exploring new technologies, and contributi
 
 ## About Me
 
-- 🎓 Fourth-year Computer Science student.
-- 💻 Currently focusing on Java Backend Development.
-- 🏆 ICPC participant with 1,000+ programming problems solved.
-- 🌱 Continuously improving my knowledge of Data Structures, Algorithms, and Software Engineering.
-- 🤝 Interested in open-source contributions and collaborative development.
-- 🎯 Open to Software Engineering and Backend Development opportunities.
+-  Fourth-year Computer Science student.
+-  Currently focusing on Java Backend Development.
+-  ICPC participant with 1,000+ programming problems solved.
+-  Continuously improving my knowledge of Data Structures, Algorithms, and Software Engineering.
+-  Interested in open-source contributions and collaborative development.
+-  Open to Software Engineering and Backend Development opportunities.
 
 ---
 
