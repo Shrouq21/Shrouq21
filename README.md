@@ -1,5 +1,5 @@
 
-# Hi, I'm Shrouq Asaad 
+# I'm Shrouq Asaad 
 
 ### Aspiring Software Engineer | Java Backend Developer | Competitive Programmer
 
